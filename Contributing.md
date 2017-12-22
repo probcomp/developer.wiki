@@ -1,7 +1,4 @@
 # Contributing
-#work
-#project/bayeslite
-#project/devops
 
 This document provides instructions for setting up a computer in preparation for contributing to the probabilistic computing stack.
 
