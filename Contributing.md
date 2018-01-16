@@ -53,7 +53,7 @@ bash miniconda.sh -b -p $HOME/miniconda
 export PATH="$HOME/miniconda/bin:$PATH"
 conda update conda
 conda install conda-build
-RUN conda install -n python2 --quiet --yes -c probcomp -c cidermole -c fritzo -c ursusest \
+conda install -n python2 --quiet --yes -c probcomp -c cidermole -c fritzo -c ursusest \
     'apsw' \
     'bayeslite=0.3.2' \
     'cgpm=0.1.2' \
