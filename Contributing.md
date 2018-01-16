@@ -53,11 +53,14 @@ bash miniconda.sh -b -p $HOME/miniconda
 export PATH="$HOME/miniconda/bin:$PATH"
 conda update conda
 conda install conda-build
-conda install -c probcomp \
+RUN conda install -n python2 --quiet --yes -c probcomp -c cidermole -c fritzo -c ursusest \
     'apsw' \
-    'bayeslite=0.3.1.1' \
-    'cgpm=0.1.1' \
+    'bayeslite=0.3.2' \
+    'cgpm=0.1.2' \
     'crosscat=0.1.56.1' \
-    'iventure=0.2.1' \
+    'distributions=2.2.1' \
+    'libprotobuf=2.6.1' \
+    'loom=0.2.10' \
+    'iventure=0.2.2' \
     'venture=0.5.1.1'
 ```
